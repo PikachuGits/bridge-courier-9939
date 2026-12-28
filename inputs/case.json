@@ -1,0 +1,15 @@
+{
+  "x": 1,
+  "stepMs": 100,
+  "jumpSteps": 9,
+  "speed": 6,
+  "cost": 1,
+  "minimum": 2,
+  "boxes": ["赤", "青"],
+  "platforms": [
+    {"id":"A","name":"药棚","left":-20,"right":0,"top":0,"amplitude":0,"period":0},
+    {"id":"B","name":"中转","left":40,"right":50,"top":0,"amplitude":0,"period":0},
+    {"id":"C","name":"摇桥","left":76,"right":88,"top":0,"amplitude":4,"period":48},
+    {"id":"D","name":"山站","left":118,"right":145,"top":0,"amplitude":0,"period":0}
+  ]
+}

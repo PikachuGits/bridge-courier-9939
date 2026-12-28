@@ -1,0 +1,4 @@
+wide-build2 第2步 x=2 首跳 期望 36 实际 45
+wide-build2 第2步 x=2 画面落点不符，目标 x=36，截图 wide-build1.png
+Error: 缺失证据 rubric/evidence/compact-win.png
+三项归档反例分别返回 1，符合预期。

@@ -1,0 +1,598 @@
+{
+  "engine": "160.0.8195.19",
+  "screens": [
+    [
+      "wide",
+      1280,
+      720
+    ],
+    [
+      "compact",
+      1024,
+      768
+    ]
+  ],
+  "notes": [
+    {
+      "id": "wide-build1",
+      "operation": "独立重建 x=1，Enter、空格后推进 900 ms",
+      "expected": {
+        "raw": 45,
+        "x": 45,
+        "y": 0,
+        "mode": "playing",
+        "deck": "B",
+        "last": "B",
+        "age": 9,
+        "launchLoad": 1,
+        "frame": 9,
+        "load": 1,
+        "dropped": []
+      },
+      "actual": {
+        "raw": 45,
+        "label": "45",
+        "field": 1,
+        "state": {
+          "frame": 9,
+          "mode": "playing",
+          "x": 45,
+          "y": 0,
+          "vx": 0,
+          "vy": 0,
+          "face": 1,
+          "deck": "B",
+          "last": "B",
+          "lastX": 45,
+          "pack": [
+            "赤"
+          ],
+          "stock": {
+            "A": [
+              "青"
+            ],
+            "B": [],
+            "C": [],
+            "D": []
+          },
+          "dropped": [],
+          "origin": 0,
+          "age": 9,
+          "distance": 45,
+          "launchLoad": 1,
+          "reason": "",
+          "note": "",
+          "until": 0,
+          "log": [
+            {
+              "ms": 0,
+              "key": "Space"
+            }
+          ],
+          "load": 1,
+          "delivered": 0,
+          "held": [],
+          "queued": [],
+          "auto": false
+        },
+        "result": "按 Q 暂存第一箱，再空手返回 A",
+        "weight": "1 / 2",
+        "delivered": "0 / 2",
+        "marks": 1,
+        "overlap": false,
+        "clipped": false,
+        "bounds": [
+          40,
+          107.5,
+          1200,
+          448
+        ],
+        "probes": {
+          "hat": {
+            "px": 491,
+            "py": 304,
+            "hits": 25
+          },
+          "mark": {
+            "px": 492,
+            "py": 509,
+            "hits": 25
+          },
+          "deck": {
+            "px": 473,
+            "py": 374,
+            "hits": 20
+          }
+        }
+      },
+      "pass": "是",
+      "screenshot": "wide-build1.png",
+      "log": "replay.json"
+    },
+    {
+      "id": "wide-build2",
+      "operation": "独立重建 x=2，Enter、空格后推进 900 ms",
+      "expected": {
+        "raw": 36,
+        "x": 36,
+        "y": 0,
+        "mode": "lost",
+        "deck": null,
+        "last": "A",
+        "age": 9,
+        "launchLoad": 2,
+        "frame": 9,
+        "load": 0,
+        "dropped": [
+          "赤",
+          "青"
+        ]
+      },
+      "actual": {
+        "raw": 36,
+        "label": "36",
+        "field": 2,
+        "state": {
+          "frame": 9,
+          "mode": "lost",
+          "x": 36,
+          "y": 0,
+          "vx": 4,
+          "vy": 8,
+          "face": 1,
+          "deck": null,
+          "last": "A",
+          "lastX": 0,
+          "pack": [],
+          "stock": {
+            "A": [],
+            "B": [],
+            "C": [],
+            "D": []
+          },
+          "dropped": [
+            "赤",
+            "青"
+          ],
+          "origin": 0,
+          "age": 9,
+          "distance": 36,
+          "launchLoad": 2,
+          "reason": "药箱坠谷",
+          "note": "",
+          "until": 0,
+          "log": [
+            {
+              "ms": 0,
+              "key": "Space"
+            }
+          ],
+          "load": 0,
+          "delivered": 0,
+          "held": [],
+          "queued": [],
+          "auto": false
+        },
+        "result": "药箱坠谷 · 最后落点 A (0 px) · R 重来",
+        "weight": "0 / 2",
+        "delivered": "0 / 2",
+        "marks": 0,
+        "overlap": false,
+        "clipped": false,
+        "bounds": [
+          40,
+          107.5,
+          1200,
+          448
+        ],
+        "probes": {
+          "hat": {
+            "px": 480,
+            "py": 361,
+            "hits": 25
+          },
+          "mark": {
+            "px": 438,
+            "py": 509,
+            "hits": 25
+          },
+          "deck": {
+            "px": 473,
+            "py": 374,
+            "hits": 0
+          }
+        }
+      },
+      "pass": "是",
+      "screenshot": "wide-build2.png",
+      "log": "replay.json"
+    },
+    {
+      "id": "wide-build3",
+      "operation": "独立重建 x=1，Enter、空格后推进 900 ms",
+      "expected": {
+        "raw": 45,
+        "x": 45,
+        "y": 0,
+        "mode": "playing",
+        "deck": "B",
+        "last": "B",
+        "age": 9,
+        "launchLoad": 1,
+        "frame": 9,
+        "load": 1,
+        "dropped": []
+      },
+      "actual": {
+        "raw": 45,
+        "label": "45",
+        "field": 1,
+        "state": {
+          "frame": 9,
+          "mode": "playing",
+          "x": 45,
+          "y": 0,
+          "vx": 0,
+          "vy": 0,
+          "face": 1,
+          "deck": "B",
+          "last": "B",
+          "lastX": 45,
+          "pack": [
+            "赤"
+          ],
+          "stock": {
+            "A": [
+              "青"
+            ],
+            "B": [],
+            "C": [],
+            "D": []
+          },
+          "dropped": [],
+          "origin": 0,
+          "age": 9,
+          "distance": 45,
+          "launchLoad": 1,
+          "reason": "",
+          "note": "",
+          "until": 0,
+          "log": [
+            {
+              "ms": 0,
+              "key": "Space"
+            }
+          ],
+          "load": 1,
+          "delivered": 0,
+          "held": [],
+          "queued": [],
+          "auto": false
+        },
+        "result": "按 Q 暂存第一箱，再空手返回 A",
+        "weight": "1 / 2",
+        "delivered": "0 / 2",
+        "marks": 1,
+        "overlap": false,
+        "clipped": false,
+        "bounds": [
+          40,
+          107.5,
+          1200,
+          448
+        ],
+        "probes": {
+          "hat": {
+            "px": 491,
+            "py": 304,
+            "hits": 25
+          },
+          "mark": {
+            "px": 492,
+            "py": 509,
+            "hits": 25
+          },
+          "deck": {
+            "px": 473,
+            "py": 374,
+            "hits": 20
+          }
+        }
+      },
+      "pass": "是",
+      "screenshot": "wide-build3.png",
+      "log": "replay.json"
+    },
+    {
+      "id": "compact-build1",
+      "operation": "独立重建 x=1，Enter、空格后推进 900 ms",
+      "expected": {
+        "raw": 45,
+        "x": 45,
+        "y": 0,
+        "mode": "playing",
+        "deck": "B",
+        "last": "B",
+        "age": 9,
+        "launchLoad": 1,
+        "frame": 9,
+        "load": 1,
+        "dropped": []
+      },
+      "actual": {
+        "raw": 45,
+        "label": "45",
+        "field": 1,
+        "state": {
+          "frame": 9,
+          "mode": "playing",
+          "x": 45,
+          "y": 0,
+          "vx": 0,
+          "vy": 0,
+          "face": 1,
+          "deck": "B",
+          "last": "B",
+          "lastX": 45,
+          "pack": [
+            "赤"
+          ],
+          "stock": {
+            "A": [
+              "青"
+            ],
+            "B": [],
+            "C": [],
+            "D": []
+          },
+          "dropped": [],
+          "origin": 0,
+          "age": 9,
+          "distance": 45,
+          "launchLoad": 1,
+          "reason": "",
+          "note": "",
+          "until": 0,
+          "log": [
+            {
+              "ms": 0,
+              "key": "Space"
+            }
+          ],
+          "load": 1,
+          "delivered": 0,
+          "held": [],
+          "queued": [],
+          "auto": false
+        },
+        "result": "按 Q 暂存第一箱，再空手返回 A",
+        "weight": "1 / 2",
+        "delivered": "0 / 2",
+        "marks": 1,
+        "overlap": false,
+        "clipped": false,
+        "bounds": [
+          22,
+          175.0625,
+          980,
+          365.859375
+        ],
+        "probes": {
+          "hat": {
+            "px": 390,
+            "py": 335,
+            "hits": 25
+          },
+          "mark": {
+            "px": 391,
+            "py": 503,
+            "hits": 23
+          },
+          "deck": {
+            "px": 376,
+            "py": 392,
+            "hits": 15
+          }
+        }
+      },
+      "pass": "是",
+      "screenshot": "compact-build1.png",
+      "log": "replay.json"
+    },
+    {
+      "id": "compact-build2",
+      "operation": "独立重建 x=2，Enter、空格后推进 900 ms",
+      "expected": {
+        "raw": 36,
+        "x": 36,
+        "y": 0,
+        "mode": "lost",
+        "deck": null,
+        "last": "A",
+        "age": 9,
+        "launchLoad": 2,
+        "frame": 9,
+        "load": 0,
+        "dropped": [
+          "赤",
+          "青"
+        ]
+      },
+      "actual": {
+        "raw": 36,
+        "label": "36",
+        "field": 2,
+        "state": {
+          "frame": 9,
+          "mode": "lost",
+          "x": 36,
+          "y": 0,
+          "vx": 4,
+          "vy": 8,
+          "face": 1,
+          "deck": null,
+          "last": "A",
+          "lastX": 0,
+          "pack": [],
+          "stock": {
+            "A": [],
+            "B": [],
+            "C": [],
+            "D": []
+          },
+          "dropped": [
+            "赤",
+            "青"
+          ],
+          "origin": 0,
+          "age": 9,
+          "distance": 36,
+          "launchLoad": 2,
+          "reason": "药箱坠谷",
+          "note": "",
+          "until": 0,
+          "log": [
+            {
+              "ms": 0,
+              "key": "Space"
+            }
+          ],
+          "load": 0,
+          "delivered": 0,
+          "held": [],
+          "queued": [],
+          "auto": false
+        },
+        "result": "药箱坠谷 · 最后落点 A (0 px) · R 重来",
+        "weight": "0 / 2",
+        "delivered": "0 / 2",
+        "marks": 0,
+        "overlap": false,
+        "clipped": false,
+        "bounds": [
+          22,
+          175.0625,
+          980,
+          365.859375
+        ],
+        "probes": {
+          "hat": {
+            "px": 381,
+            "py": 382,
+            "hits": 25
+          },
+          "mark": {
+            "px": 347,
+            "py": 503,
+            "hits": 23
+          },
+          "deck": {
+            "px": 376,
+            "py": 392,
+            "hits": 0
+          }
+        }
+      },
+      "pass": "是",
+      "screenshot": "compact-build2.png",
+      "log": "replay.json"
+    },
+    {
+      "id": "compact-build3",
+      "operation": "独立重建 x=1，Enter、空格后推进 900 ms",
+      "expected": {
+        "raw": 45,
+        "x": 45,
+        "y": 0,
+        "mode": "playing",
+        "deck": "B",
+        "last": "B",
+        "age": 9,
+        "launchLoad": 1,
+        "frame": 9,
+        "load": 1,
+        "dropped": []
+      },
+      "actual": {
+        "raw": 45,
+        "label": "45",
+        "field": 1,
+        "state": {
+          "frame": 9,
+          "mode": "playing",
+          "x": 45,
+          "y": 0,
+          "vx": 0,
+          "vy": 0,
+          "face": 1,
+          "deck": "B",
+          "last": "B",
+          "lastX": 45,
+          "pack": [
+            "赤"
+          ],
+          "stock": {
+            "A": [
+              "青"
+            ],
+            "B": [],
+            "C": [],
+            "D": []
+          },
+          "dropped": [],
+          "origin": 0,
+          "age": 9,
+          "distance": 45,
+          "launchLoad": 1,
+          "reason": "",
+          "note": "",
+          "until": 0,
+          "log": [
+            {
+              "ms": 0,
+              "key": "Space"
+            }
+          ],
+          "load": 1,
+          "delivered": 0,
+          "held": [],
+          "queued": [],
+          "auto": false
+        },
+        "result": "按 Q 暂存第一箱，再空手返回 A",
+        "weight": "1 / 2",
+        "delivered": "0 / 2",
+        "marks": 1,
+        "overlap": false,
+        "clipped": false,
+        "bounds": [
+          22,
+          175.0625,
+          980,
+          365.859375
+        ],
+        "probes": {
+          "hat": {
+            "px": 390,
+            "py": 335,
+            "hits": 25
+          },
+          "mark": {
+            "px": 391,
+            "py": 503,
+            "hits": 23
+          },
+          "deck": {
+            "px": 376,
+            "py": 392,
+            "hits": 15
+          }
+        }
+      },
+      "pass": "是",
+      "screenshot": "compact-build3.png",
+      "log": "replay.json"
+    }
+  ],
+  "faults": []
+}

@@ -1,0 +1,13 @@
+构建成功，输入 x 1
+wide-build1 独立重建 x=1，Enter、空格后推进 900 ms 期望 45 实际 45 是
+构建成功，输入 x 2
+wide-build2 独立重建 x=2，Enter、空格后推进 900 ms 期望 36 实际 36 是
+构建成功，输入 x 1
+wide-build3 独立重建 x=1，Enter、空格后推进 900 ms 期望 45 实际 45 是
+构建成功，输入 x 1
+compact-build1 独立重建 x=1，Enter、空格后推进 900 ms 期望 45 实际 45 是
+构建成功，输入 x 2
+compact-build2 独立重建 x=2，Enter、空格后推进 900 ms 期望 36 实际 36 是
+构建成功，输入 x 1
+compact-build3 独立重建 x=1，Enter、空格后推进 900 ms 期望 45 实际 45 是
+replay 6 条记录通过，异常 0

@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#12383a">
+<title>绳桥送药人 · 雾岭山站</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<main>
+<header>
+  <svg width="63" height="63" viewBox="0 0 64 64" aria-hidden="true">
+    <circle cx="31" cy="31" r="29" fill="#ffc066"/>
+    <path d="M0 52 25 13 36 32 44 21 64 52Z" fill="#15514b"/>
+    <path d="M25 13 15 29 23 25 28 33 29 26 35 30Z" fill="#fff6d9"/>
+    <path d="M10 51 Q19 44 32 48T54 45" stroke="#ffda89" stroke-width="3" fill="none"/>
+    <path d="M46 7v12m-6-6h12" stroke="#fff6d9" stroke-width="4"/>
+  </svg>
+  <div class="name"><h1>绳桥送药人</h1><p id="objective">跨越断桥，送两只药箱到山站</p></div>
+  <div class="stats">
+    <div>
+      <svg width="40" height="42" viewBox="0 0 40 42" aria-hidden="true">
+        <g stroke="#ffcc73" stroke-width="2.5" fill="none"><rect x="6" y="8" width="28" height="30" rx="7"/><path d="M14 8V4H26V8 M7 21H34 M14 15H26"/></g>
+        <rect class="slot" x="11" y="25" width="8" height="8" rx="2" fill="#f16f44"/>
+        <rect class="slot" x="21" y="25" width="8" height="8" rx="2" fill="#3ed3b5"/>
+      </svg>
+      <div><span>背负药箱</span><strong id="load">1 / 2</strong></div>
+    </div>
+    <div><div><span>山站签收</span><strong id="delivered">0 / 2</strong></div></div>
+    <div><div><span>本跳距离</span><strong><output id="distance">—</output> <small>px</small></strong></div></div>
+  </div>
+</header>
+<div class="view">
+  <canvas id="game" width="1200" height="448" aria-label="雾岭绳桥。由 A 药棚向右，依次经过 B 中转、C 摇桥，到达 D 山站。"></canvas>
+  <div id="tag"><i></i><span id="status">待出发</span></div>
+  <div id="pace">每步 5 px</div>
+</div>
+<section aria-label="游戏反馈">
+  <p role="status" id="result">正在装好药箱…</p>
+  <div class="lifecycle">
+    <button id="start">出发 <kbd>Enter</kbd></button>
+    <button id="pause" hidden>暂停 <kbd>Esc</kbd></button>
+    <button id="reset">重来 <kbd>R</kbd></button>
+    <button id="replay"><svg width="15" height="16" viewBox="0 0 15 16" aria-hidden="true"><path d="M2 1L14 8 2 15Z" fill="currentColor"/></svg>示范</button>
+  </div>
+</section>
+<nav aria-label="操作">
+  <button data-key="ArrowLeft" aria-label="向左"><kbd>←</kbd></button>
+  <button data-key="ArrowRight" aria-label="向右"><kbd>→</kbd></button>
+  <span>移动</span>
+  <button data-key="Space"><kbd>空格</kbd> 起跳</button>
+  <button data-key="KeyE"><kbd>E</kbd> 装箱</button>
+  <button data-key="KeyQ"><kbd>Q</kbd> 卸箱</button>
+  <div class="options">
+    <label for="x">起点负重</label>
+    <select id="x" aria-label="起点负重">
+      <option value="0">0 箱</option><option value="1">1 箱</option><option value="2">2 箱</option>
+    </select>
+    <button id="probe">试跳</button>
+  </div>
+</nav>
+<p id="error" role="alert"></p>
+</main>
+<script type="module" src="main.mjs"></script>
+</html>

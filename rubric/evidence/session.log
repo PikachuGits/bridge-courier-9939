@@ -1,0 +1,66 @@
+离线通过。8 个发布文件，45 个非法输入，7 组速度含下限，1536 处接触边界，三条路线各 57 步。
+wide-start 初始画面与按键 期望 null 实际 null 是
+wide-go 开始 期望 null 实际 null 是
+wide-air 背一箱腾空至第 5 步 期望 25 实际 25 是
+wide-relay 落入 B 台面 期望 45 实际 45 是
+wide-leave Q 将赤箱寄存在 B 期望 45 实际 45 是
+wide-back 空手返程 A 期望 54 实际 54 是
+wide-collect E 背起青箱 期望 54 实际 54 是
+wide-second 带第二箱到 B 期望 45 实际 45 是
+wide-both E 收回寄放药箱 期望 45 实际 45 是
+wide-swing 双箱落在摇桥右端，恰含端点 期望 36 实际 36 是
+wide-ride 跟随摇桥左移一像素 期望 36 实际 36 是
+wide-station 到山站，等待卸货 期望 36 实际 36 是
+wide-receipt 第一份签收 期望 36 实际 36 是
+wide-win Q 交付两箱获得胜利 期望 36 实际 36 是
+wide-frozen 胜利后继续输入 60 步时长 期望 36 实际 36 是
+wide-respawn 完成后 R 还原初始箱位和速度 期望 null 实际 null 是
+wide-repeat 重开后再完成同一整局 期望 36 实际 36 是
+wide-locked 空中尝试卸箱再装箱 期望 25 实际 25 是
+wide-pause Esc 暂停 60 步，每步输入一次 期望 25 实际 25 是
+wide-resume 恢复首步，无积压按键 期望 30 实际 30 是
+wide-new B 落地后响应新卸箱输入 期望 45 实际 45 是
+wide-loss A 取两箱，距离不足落空 期望 36 实际 36 是
+wide-over 失败后操作 60 步时长，状态仍冻结 期望 36 实际 36 是
+wide-restart 失败后 R 重启，清除速度与输入 期望 null 实际 null 是
+wide-early 不等待二次起跳，第 18 步恰好踩到摇桥右端 期望 45 实际 45 是
+wide-late 在 B 等 18 步再跳，同一距离错过摇桥 期望 45 实际 45 是
+wide-bound 长按左键钳制在药棚左柱 期望 null 实际 null 是
+wide-turn 换向回到出发端 期望 null 实际 null 是
+wide-probe1 面板起点负重 1，点击试跳 期望 45 实际 45 是
+wide-probe2 面板起点负重 2，点击试跳 期望 36 实际 36 是
+wide-probe3 面板起点负重 1，点击试跳 期望 45 实际 45 是
+wide-demo 按时间戳自动重放示范 期望 36 实际 36 是
+compact-start 初始画面与按键 期望 null 实际 null 是
+compact-go 开始 期望 null 实际 null 是
+compact-air 背一箱腾空至第 5 步 期望 25 实际 25 是
+compact-relay 落入 B 台面 期望 45 实际 45 是
+compact-leave Q 将赤箱寄存在 B 期望 45 实际 45 是
+compact-back 空手返程 A 期望 54 实际 54 是
+compact-collect E 背起青箱 期望 54 实际 54 是
+compact-second 带第二箱到 B 期望 45 实际 45 是
+compact-both E 收回寄放药箱 期望 45 实际 45 是
+compact-swing 双箱落在摇桥右端，恰含端点 期望 36 实际 36 是
+compact-ride 跟随摇桥左移一像素 期望 36 实际 36 是
+compact-station 到山站，等待卸货 期望 36 实际 36 是
+compact-receipt 第一份签收 期望 36 实际 36 是
+compact-win Q 交付两箱获得胜利 期望 36 实际 36 是
+compact-frozen 胜利后继续输入 60 步时长 期望 36 实际 36 是
+compact-respawn 完成后 R 还原初始箱位和速度 期望 null 实际 null 是
+compact-repeat 重开后再完成同一整局 期望 36 实际 36 是
+compact-locked 空中尝试卸箱再装箱 期望 25 实际 25 是
+compact-pause Esc 暂停 60 步，每步输入一次 期望 25 实际 25 是
+compact-resume 恢复首步，无积压按键 期望 30 实际 30 是
+compact-new B 落地后响应新卸箱输入 期望 45 实际 45 是
+compact-loss A 取两箱，距离不足落空 期望 36 实际 36 是
+compact-over 失败后操作 60 步时长，状态仍冻结 期望 36 实际 36 是
+compact-restart 失败后 R 重启，清除速度与输入 期望 null 实际 null 是
+compact-early 不等待二次起跳，第 18 步恰好踩到摇桥右端 期望 45 实际 45 是
+compact-late 在 B 等 18 步再跳，同一距离错过摇桥 期望 45 实际 45 是
+compact-bound 长按左键钳制在药棚左柱 期望 null 实际 null 是
+compact-turn 换向回到出发端 期望 null 实际 null 是
+compact-probe1 面板起点负重 1，点击试跳 期望 45 实际 45 是
+compact-probe2 面板起点负重 2，点击试跳 期望 36 实际 36 是
+compact-probe3 面板起点负重 1，点击试跳 期望 45 实际 45 是
+compact-demo 按时间戳自动重放示范 期望 36 实际 36 是
+session 64 条记录通过，异常 0

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="420" viewBox="0 0 1000 420">
+<rect width="1000" height="420" fill="#133739"/>
+<g font-family="sans-serif" font-weight="bold" fill="#f9edc9">
+<text x="36" y="49" font-size="25">绳桥送药人　按键与状态流向</text>
+<path d="M185 180h90m150 0h120m-120 10l130 110m115-120h92m-92-5 92-65M350 145V95h270v55" stroke="#82debc" stroke-width="3" fill="none"/>
+<g fill="#ffd385">
+<rect x="30" y="150" width="155" height="60" rx="8"/><rect x="275" y="150" width="150" height="60" rx="8"/><rect x="545" y="150" width="125" height="60" rx="8"/>
+<rect x="762" y="75" width="208" height="65" rx="8"/><rect x="762" y="150" width="208" height="60" rx="8"/>
+<rect x="542" y="268" width="155" height="60" rx="8"/></g>
+<g fill="#162f31" font-size="19" text-anchor="middle">
+<text x="107" y="188">准备与目标</text><text x="350" y="188">站在台面</text><text x="607" y="188">跳跃中</text>
+<text x="866" y="115">未接触 · 失败</text><text x="866" y="188">接触 · 回到台面</text><text x="620" y="305">D 签收两只</text>
+</g>
+<g font-size="17">
+<text x="202" y="164">Enter</text><text x="463" y="164">空格</text>
+<text x="396" y="86">下穿台面时检测接触</text><text x="34" y="253">← → 行走转身　E 装箱　Q 卸箱</text>
+<text x="426" y="267">Q 交货</text><text x="714" y="304">通关</text>
+<text x="34" y="379">Esc 暂停或恢复　　R 随时重来　　试跳只演算首跳　　示范按操作时刻重演</text>
+</g></g></svg>
